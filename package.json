@@ -1,0 +1,15 @@
+{
+  "name": "devtinder",
+  "version": "1.0.0",
+  "description": "tinder for techs",
+  "license": "ISC",
+  "author": "Shaikh Ahmed Hussain",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+   "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
